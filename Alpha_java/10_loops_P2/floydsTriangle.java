@@ -11,6 +11,8 @@ public class floydsTriangle {
             System.out.println();
         }
         
+
+        
     }
     public static void main(String[] args) {
         floyds_Triangle(5);
